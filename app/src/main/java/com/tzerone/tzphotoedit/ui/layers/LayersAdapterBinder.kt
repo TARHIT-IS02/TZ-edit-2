@@ -7,6 +7,7 @@ import android.view.View
 import android.widget.Toast
 import com.tzerone.tzphotoedit.R
 import com.tzerone.tzphotoedit.databinding.ItemLayerBinding
+import com.tzerone.tzphotoedit.engine.ClippingMaskRenderer
 import com.tzerone.tzphotoedit.engine.LayerCopyHelper
 import com.tzerone.tzphotoedit.engine.MultiSelectAndArtboardMath
 import com.tzerone.tzphotoedit.engine.MultiSelectAndArtboardMath.GroupTreePos
