@@ -20,12 +20,12 @@ class ToolsModifierStoreTest {
                 "styles", "edit", "delete", "copy", "font",
                 "to front", "to back", "layer up", "layer down",
                 "position", "relative position", "fit size", "rotate",
-                "size", "align", "style", "case", "spacing", "padding", "curve", "background", "texture",
+                "size", "align", "style", "case", "spacing", "padding", "curve", "background", "texture", "material",
                 "color", "eyedropper", "color palette", "Grad Crop", "opacity",
                 "stroke", "shadow", "Realistic Shadow", "inner shadow", "emboss", "reflection",
                 "shining", "glow", "relight", "blend",
                 "mask", "perspective", "3d rotate", "3d text", "3d shadow",
-                "pathfinder", "shape builder", "path", "to shape", "to image"
+                "pathfinder", "shape builder", "split grid", "logo grid", "path", "to shape", "to image"
             ),
             ToolsModifierStore.defaultToolsFor(ToolArea.TEXT_SELECTED).map { it.label }
         )
@@ -42,7 +42,7 @@ class ToolsModifierStoreTest {
                 "position", "relative position", "relative size", "fit size", "rotate", "padding", "radius",
                 "color", "eyedropper", "color palette", "filters", "color grade", "opacity", "blur", "Grad Crop",
                 "auto bg remover", "cutout", "eraser", "erase color", "retouch", "warp", "mask",
-                "stroke", "shadow", "Realistic Shadow", "inner shadow", "emboss", "reflection",
+                "stroke", "shadow", "Realistic Shadow", "inner shadow", "material", "emboss", "reflection",
                 "shining", "glow", "relight", "rim light", "blend",
                 "perspective", "3d rotate", "3d image", "3d shadow", "rotate copy"
             ),
@@ -50,7 +50,7 @@ class ToolsModifierStoreTest {
         )
 
         assertEquals(
-            listOf("styles", "shapes", "shaper", "input svg", "import files", "paste svg", "bezier", "arrow"),
+            listOf("styles", "shapes", "shaper", "image trace", "split grid", "input svg", "import files", "paste svg", "bezier", "arrow"),
             ToolsModifierStore.defaultToolsFor(ToolArea.SHAPES_EMPTY).map { it.label }
         )
 
@@ -59,7 +59,7 @@ class ToolsModifierStoreTest {
                 "styles", "edit", "edit points", "delete", "copy",
                 "to front", "to back", "layer up", "layer down",
                 "position", "relative position", "relative size", "fit size", "rotate", "padding", "radius",
-                "color", "eyedropper", "color palette", "texture", "stroke", "Grad Crop", "opacity",
+                "color", "eyedropper", "color palette", "texture", "material", "stroke", "Grad Crop", "opacity",
                 "pathfinder", "shape builder", "path", "rotate copy", "shaper",
                 "blur", "shadow", "Realistic Shadow", "inner shadow", "emboss", "reflection",
                 "shining", "glow", "relight", "rim light", "blend",
